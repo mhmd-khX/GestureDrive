@@ -1,0 +1,38 @@
+# GestureDrive
+
+### A Vision-Based Hand Gesture Controlled Mobile Robot Using Raspberry Pi and Machine Learning
+
+## Project Overview
+GestureDrive is a mobile robot project that aims to control robot movement using hand gestures through computer vision and machine learning.
+
+## Hardware Components
+- Raspberry Pi
+- Raspberry Pi Camera Module 3
+- L298N Motor Driver
+- Two DC Motors
+- Two HC-SR04 Ultrasonic Sensors
+- Two-Level Robot Chassis
+
+## Phase 2 Implementation
+- DC motor testing and movement control.
+- Front and rear ultrasonic sensor testing.
+- Raspberry Pi camera testing.
+- Hand landmark detection using MediaPipe.
+
+## Source Code
+This repository contains Python files for:
+- DC motor testing (`motor_test.py`)
+- Ultrasonic sensor testing (`robot_test.py`)
+- Hand landmark detection (`hand_detection.py`)
+
+## Future Work
+- Hand gesture classification.
+- Gesture-based robot movement.
+- Integration of obstacle detection with robot navigation.
+
+## Technologies
+- Python
+- Raspberry Pi
+- OpenCV
+- MediaPipe
+- GPIO Zero
